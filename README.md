@@ -1,0 +1,4 @@
+- Universidad: Universidad Nacional de Colombia
+- Actividad: Actividad 6 – Programación Orientada a Objetos 2026-2S
+- Estudiante: Santiago Herrera Martínez
+- Docente: Walter Hugo Arboleda Mazo
